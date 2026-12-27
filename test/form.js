@@ -4,12 +4,12 @@
   if (!form) return;
   var status = form.querySelector('.form-status');
   var button = form.querySelector('button[type="submit"]');
-  var failed = '送信できませんでした。お手数ですが、メールまたはInstagramからご連絡ください。';
+  var failed = '送信できませんでした。お手数ですが、backroom.works2026@gmail.com までご連絡ください。';
 
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     if (form.action.indexOf('FORM_ID') !== -1) {
-      status.textContent = 'フォームは準備中です。メールまたはInstagramからご連絡ください。';
+      status.textContent = 'フォームは準備中です。backroom.works2026@gmail.com までご連絡ください。';
       return;
     }
     button.disabled = true;
