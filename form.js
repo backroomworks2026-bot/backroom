@@ -17,7 +17,7 @@
     fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
       .then(function (res) {
         if (!res.ok) throw new Error('HTTP ' + res.status);
-        try { sessionStorage.setItem('contact_sent', '1'); } catch (err) {}
+        try { sessionStorage.setItem('contact_sent', form.elements.email.value.trim() || '1'); } catch (err) {}
         location.href = './thanks.html';
       })
       .catch(function () {
